@@ -1,0 +1,43 @@
+{
+  "name": "@sand-pusher/vscode-extension",
+  "version": "1.0.0",
+  "description": "Sand Pusher VS Code Extension - GUI for development environment generator",
+  "main": "./dist/extension.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:webview": "node scripts/build-webview.js",
+    "dev": "tsc -watch -p tsconfig.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sand-pusher/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "activationEvents": [
+    "onView:sandPusherView",
+    "onCommand:sandPusher.openPanel"
+  ],
+  "contributes": {
+    "views": {
+      "explorer": [
+        {
+          "id": "sandPusherView",
+          "name": "Sand Pusher"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "sandPusher.openPanel",
+        "title": "Open Sand Pusher"
+      }
+    ]
+  }
+}

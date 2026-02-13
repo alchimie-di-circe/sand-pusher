@@ -1,0 +1,28 @@
+{
+  "name": "sand-pusher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CLI + VS Code extension for Sand Pusher - AI development environment generator",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "build:core": "pnpm --filter @sand-pusher/core run build",
+    "build:cli": "pnpm --filter @sand-pusher/cli run build",
+    "build:vscode": "pnpm --filter @sand-pusher/vscode-extension run build",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.9.3",
+    "eslint": "^9.39.1",
+    "prettier": "^3.2.0",
+    "vitest": "^1.5.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

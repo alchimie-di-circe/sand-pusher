@@ -1,0 +1,28 @@
+{
+  "name": "@sand-pusher/cli",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sand Pusher CLI - Terminal-first development environment generator",
+  "bin": {
+    "sand-pusher": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@sand-pusher/core": "workspace:*",
+    "chalk": "^5.3.0",
+    "clipanion": "^4.0.0-rc.4",
+    "enquirer": "^2.4.1",
+    "boxen": "^7.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^1.5.0"
+  }
+}
