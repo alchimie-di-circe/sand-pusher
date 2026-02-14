@@ -14,6 +14,10 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 - [x] ESLint configuration
 - [x] Memory bank documentation
 - [x] Recipe system for common features
+- [x] Proposed/updated `sand-pusher/README.md` for Sand Pusher monorepo with:
+  - PRD alignment section (confirming no major scope drift)
+  - narrowed personal scope for registries (frontend/AI/DB/MCP/CLI/UI/Generative UI)
+  - deep-research section split by category to avoid MCP vs provider confusion
 
 ## Current Structure
 
@@ -85,3 +89,4 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+| 2026-02-13 | Sand Pusher README revised with PRD alignment + narrowed registry/deep-research scope |
